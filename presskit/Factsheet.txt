@@ -1,0 +1,125 @@
+SANTA NEEDS YOU! - PRESS KIT FACT SHEET
+=======================================
+
+The elves goofed off. Now Santa needs you.
+
+
+FACTS
+-----
+Game:        Santa Needs You!
+Developer:   Titanz Game
+Publisher:   Titanz Game
+Release:     December 2026
+Price:       To be announced
+Store:       https://store.steampowered.com/app/5806490/Santa_Needs_You/
+Platforms:   Windows, macOS, Linux. Plays on Steam Deck.
+Players:     1 to 4: solo, online co-op or LAN co-op
+Genre:       Co-op, casual, simulation
+Controls:    Keyboard and mouse, or full controller support
+Voice chat:  Built-in proximity voice chat
+Languages:   21 (English, French, Italian, German, Spanish (Spain),
+             Spanish (Latin America), Portuguese (Brazil),
+             Portuguese (Portugal), Czech, Dutch, Hungarian, Polish,
+             Russian, Swedish, Turkish, Ukrainian, Japanese, Korean,
+             Simplified Chinese, Traditional Chinese, Thai)
+Website:     https://titanzgame.com/
+Contact:     contact@titanzgame.com
+
+
+IN ONE LINE
+-----------
+Santa Needs You! is a co-op game where you and up to three friends wrap
+100,000 Christmas gifts by hand, then build a workshop that does it
+faster.
+
+
+SHORT DESCRIPTION (about 50 words)
+----------------------------------
+The elves goofed off, and now Santa needs you. It's Christmas Eve, and
+100,000 gifts are not wrapped. Cut the paper, fold it, tape it, add a
+ribbon and a bow, then load Santa's sleigh. Play solo or in online co-op
+for up to 4 players.
+
+
+LONG DESCRIPTION
+----------------
+It is Christmas Eve. In the workshop stands a Christmas tree as tall as
+a tower, made of gift boxes. The elves played in the snow all year, and
+nobody wrapped a single gift. Santa needs 100,000 of them.
+
+Every gift goes through the same six steps, and each step is done with
+your own hands instead of a button press. Play alone, or split the
+stations between friends and keep the line moving.
+
+  1. Carry     Take a box from the tree to the cutting station.
+  2. Cut       Follow the line on the wrapping paper with scissors.
+  3. Fold      Fold the paper over every side and stick on the child's
+               name tag.
+  4. Tape      Pull a strip of tape along each side.
+  5. Decorate  Pull the ribbon across the gift and put a bow on top.
+  6. Deliver   Load Santa's sleigh. When it is full, the reindeer take
+               off.
+
+
+KEY FEATURES
+------------
+- Co-op for 1 to 4 players. Host a room and let friends join by Steam
+  invite, room code or the public room list, even after the game has
+  started. The team shares coins, upgrades, elves and the sleigh.
+- Proximity voice chat is built in. Friends sound louder when they stand
+  closer.
+- Design your own wrapping paper. Pick a colour, add up to 4 layers from
+  12 patterns, and choose a matte, glossy, metallic or glitter finish.
+  Then pick from 5 ribbon styles, 4 bow types and 7 colours.
+- Build a better workshop. 26 upgrades let you carry more boxes, run
+  faster and get a bigger sleigh with up to 8 reindeer. Every station
+  grows from hand work to a crank, a wind-up key and a fully automatic
+  machine.
+- Machines that break. Paper gets stuck, a fuse blows, a gear falls off.
+  Someone has to fix the machine to keep the gifts moving.
+- Elf helpers. Hire up to 5 elves and give each one a job. The workshop
+  has room for 6, players and elves together.
+- Take a break like the elves did. Throw snowballs, build a snowman,
+  start the toy train, or hit a friend on the head with a box.
+- Save Christmas, then do it again. Send all the gifts and watch the
+  fireworks. Then start the next Christmas with a new tree and keep your
+  elves and upgrades.
+
+
+SYSTEM REQUIREMENTS (WINDOWS)
+-----------------------------
+Minimum:      Windows 10 64-bit, Intel Core i5-4590 or AMD Ryzen 3 1200,
+              8 GB RAM, GeForce GTX 1050 Ti 4 GB or Radeon RX 570 4 GB,
+              4 GB storage, broadband internet.
+Recommended:  Windows 10 or 11 64-bit, Intel Core i5-8400 or AMD Ryzen 5
+              2600, 16 GB RAM, GeForce GTX 1660 Super 6 GB or Radeon
+              RX 5600 XT 6 GB, 4 GB storage, broadband internet.
+A microphone is needed for voice chat.
+
+
+ABOUT TITANZ GAME
+-----------------
+Titanz Game is a Unity game studio. The team builds its own games and
+also develops and ports games for other studios, on PC, VR and mobile.
+Its developers have shipped games with more than 25 million downloads.
+
+
+WHAT IS IN THIS KIT
+-------------------
+Online:        https://titanzgame.com/presskit/
+Factsheet.txt  This file.
+screenshots/   12 screenshots, 1920x1080 JPG, no text or logos.
+clips/         8 silent gameplay loops, 3 to 10 seconds, MP4 (H.264).
+art/           Logo PNG with transparent background, key art 1920x1080
+               with and without logo, Steam capsules, library hero
+               3840x1240 and the game icon.
+Trailer:       Gameplay trailer, 1 min 6 s, 1920x1080 MP4. It is a
+               separate download on the press kit page.
+
+
+CONTACT
+-------
+For Steam keys, interviews or anything missing from this kit:
+contact@titanzgame.com
+
+(c) 2026 Titanz Game. All rights reserved.

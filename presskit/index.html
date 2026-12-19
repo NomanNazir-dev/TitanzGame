@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="darkreader-lock">
+<title>Santa Needs You! Press Kit | Titanz Games</title>
+<meta name="description" content="Press kit for Santa Needs You!, a 1 to 4 player co-op game where you wrap 100,000 Christmas gifts by hand. Facts, trailer, screenshots, clips, logo and key art.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://titanzgame.com/presskit/">
+<meta property="og:title" content="Santa Needs You! Press Kit">
+<meta property="og:description" content="Co-op for 1 to 4 players. Wrap 100,000 Christmas gifts by hand, then build a workshop that does it faster. Coming to Steam in December 2026.">
+<meta property="og:image" content="https://titanzgame.com/presskit/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Same tokens as the homepage, plus a Christmas red accent for this game. */
+:root {
+  --bg: #0a0c10; --bg-2: #0f1218; --surface: #141820; --line: #232a35;
+  --text: #eaeef3; --muted: #8f9aa8; --cyan: #2be3c4; --red: #ff4b4b;
+  --display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+  --body: 'Barlow', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --max: 1180px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding-inline: 20px; }
+section { padding-block: 72px; scroll-margin-top: 68px; }
+section.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+.eyebrow { font: 500 .78rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); display: inline-flex; gap: 10px; align-items: center; }
+.eyebrow::before { content: ''; width: 18px; height: 2px; background: var(--cyan); }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; line-height: .95; letter-spacing: .01em; text-wrap: balance; }
+h2 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); margin-top: 14px; }
+h3 { font-size: 1.5rem; }
+.lead { color: var(--muted); font-size: 1.15rem; max-width: 62ch; margin-top: 16px; }
+p + p { margin-top: 14px; }
+.muted { color: var(--muted); }
+.btn { display: inline-flex; align-items: center; gap: 10px; font: 700 1rem/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 16px 24px; border-radius: 4px; text-decoration: none; border: 2px solid var(--cyan); transition: transform .15s, border-color .15s, color .15s; }
+.btn small { font: 500 .72rem var(--mono); letter-spacing: .04em; opacity: .75; }
+.btn.primary { background: var(--cyan); color: #04120f; }
+.btn.primary:hover { transform: translateY(-2px); }
+.btn.ghost { color: var(--text); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+
+/* NAV */
+.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
+.brand { font: 800 1.45rem/1 var(--display); letter-spacing: .06em; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.brand b { color: var(--cyan); }
+.brand img { height: 38px; width: auto; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { text-decoration: none; color: var(--muted); font-weight: 500; font-size: .98rem; }
+.nav-links a:hover { color: var(--text); }
+.nav .btn { padding: 11px 16px; font-size: .9rem; }
+
+/* HERO */
+.hero { position: relative; overflow: hidden; padding-block: 56px 64px; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(760px 420px at 80% 10%, color-mix(in srgb, var(--red) 14%, transparent), transparent 70%), radial-gradient(600px 400px at 0% 100%, color-mix(in srgb, var(--cyan) 9%, transparent), transparent 70%); pointer-events: none; }
+.hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px; align-items: center; }
+.hero-logo { width: min(520px, 100%); margin-top: 18px; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
+.hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.hero-art { border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.hero-art img { width: 100%; }
+
+/* FACTS */
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 36px; }
+.fact { background: var(--surface); padding: 18px 20px; }
+.fact dt { font: 500 .72rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.fact dd { font-size: 1.02rem; }
+.fact dd a { color: var(--cyan); }
+
+/* TEXT BLOCKS */
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; margin-top: 32px; }
+.steps { list-style: none; counter-reset: s; display: grid; gap: 10px; margin-top: 18px; }
+.steps li { counter-increment: s; padding: 12px 16px 12px 56px; position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.steps li::before { content: counter(s); position: absolute; left: 16px; top: 10px; font: 800 1.5rem/1 var(--display); color: var(--red); }
+.steps b { font-family: var(--display); text-transform: uppercase; letter-spacing: .05em; font-size: 1.1rem; margin-right: 6px; }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.feature { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px 24px; }
+.feature h3 { margin-bottom: 8px; }
+.feature p { color: var(--muted); }
+.copy { position: relative; }
+.copy pre { white-space: pre-wrap; font: 17px/1.6 var(--body); color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; margin-top: 10px; }
+.copy button { position: absolute; top: 0; right: 0; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 4px; padding: 4px 10px; font: 500 .75rem var(--mono); cursor: pointer; }
+.copy button:hover { color: var(--cyan); border-color: var(--cyan); }
+
+/* MEDIA */
+.trailer { margin-top: 32px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.trailer video { width: 100%; aspect-ratio: 16 / 9; }
+.media-links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 32px; }
+.tile { text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s; }
+.tile:hover { border-color: var(--cyan); }
+.tile img, .tile video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+.tile .cap { display: flex; justify-content: space-between; gap: 10px; padding: 10px 14px; font-size: .92rem; color: var(--muted); }
+.tile .cap span:last-child { font: 500 .72rem/1.8 var(--mono); white-space: nowrap; }
+.tile.contain img { object-fit: contain; padding: 14px; background: repeating-conic-gradient(#1b2029 0 25%, #151a22 0 50%) 0 0 / 22px 22px; }
+.tile.tall img { aspect-ratio: auto; height: 260px; object-fit: contain; background: #000; }
+
+.req { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.req dl { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 24px; display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; }
+.req h3 { grid-column: 1 / -1; margin-bottom: 8px; }
+.req dt { color: var(--muted); }
+
+.contact { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+
+footer { border-top: 1px solid var(--line); padding-block: 30px; color: var(--muted); font-size: .9rem; }
+footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
+footer a { text-decoration: none; }
+footer a:hover { color: var(--cyan); }
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .hero .wrap, .cols, .features, .req { grid-template-columns: 1fr; }
+  .facts, .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .facts, .grid { grid-template-columns: 1fr; }
+  .nav .btn { display: none; }
+  section { padding-block: 52px; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="/" class="brand"><img src="/assets/images/logo-mark.png" alt="" width="73" height="38">TITANZ <b>GAMES</b></a>
+    <nav class="nav-links">
+      <a href="#facts">Facts</a>
+      <a href="#about">About</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#clips">Clips</a>
+      <a href="#art">Logo &amp; art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="SantaNeedsYou_PressKit.zip" class="btn primary" download>Download kit <small>24 MB</small></a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Press kit</span>
+      <h1>Santa Needs You!</h1>
+      <img class="hero-logo" src="art/SantaNeedsYou_logo_transparent.png" alt="Santa Needs You! logo" width="1180" height="620">
+      <p class="lead">A co-op game where you and up to three friends wrap 100,000 Christmas gifts by hand, then build a workshop that does it faster.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="SantaNeedsYou_PressKit.zip" download>Download press kit <small>24 MB</small></a>
+        <a class="btn ghost" href="https://store.steampowered.com/app/5806490/Santa_Needs_You/" target="_blank" rel="noopener">Wishlist on Steam</a>
+      </div>
+    </div>
+    <div class="hero-art"><img src="art/SantaNeedsYou_keyart_1920x1080_nologo.jpg" alt="Four elves in a snowy courtyard holding boxes, scissors, a wrapped gift and a snowball, with a giant Christmas tree behind them" width="1920" height="1080"></div>
+  </div>
+</section>
+
+<section id="facts" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Fact sheet</span>
+    <h2>The facts</h2>
+    <dl class="facts">
+      <div class="fact"><dt>Game</dt><dd>Santa Needs You!</dd></div>
+      <div class="fact"><dt>Developer &amp; publisher</dt><dd>Titanz Game (as listed on Steam)</dd></div>
+      <div class="fact"><dt>Release</dt><dd>December 2026</dd></div>
+      <div class="fact"><dt>Platforms</dt><dd>Windows, macOS, Linux. Plays on Steam Deck.</dd></div>
+      <div class="fact"><dt>Players</dt><dd>1 to 4: solo, online co-op or LAN co-op</dd></div>
+      <div class="fact"><dt>Price</dt><dd>To be announced</dd></div>
+      <div class="fact"><dt>Genre</dt><dd>Co-op, casual, simulation</dd></div>
+      <div class="fact"><dt>Controls</dt><dd>Keyboard and mouse, or full controller support</dd></div>
+      <div class="fact"><dt>Voice chat</dt><dd>Built-in proximity voice chat</dd></div>
+      <div class="fact"><dt>Store</dt><dd><a href="https://store.steampowered.com/app/5806490/Santa_Needs_You/" target="_blank" rel="noopener">Steam app 5806490</a></dd></div>
+      <div class="fact"><dt>Website</dt><dd><a href="https://titanzgame.com/">titanzgame.com</a></dd></div>
+      <div class="fact"><dt>Press contact</dt><dd><a href="mailto:contact@titanzgame.com?subject=Santa%20Needs%20You%20press">contact@titanzgame.com</a></dd></div>
+    </dl>
+    <p class="muted" style="margin-top:18px">Languages (21): English, French, Italian, German, Spanish (Spain), Spanish (Latin America), Portuguese (Brazil), Portuguese (Portugal), Czech, Dutch, Hungarian, Polish, Russian, Swedish, Turkish, Ukrainian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Thai.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">About the game</span>
+    <h2>The elves goofed off. Now Santa needs you.</h2>
+    <div class="cols">
+      <div>
+        <div class="copy">
+          <h3>Short description</h3>
+          <button type="button" data-copy="short">Copy</button>
+          <pre id="short">The elves goofed off, and now Santa needs you. It's Christmas Eve, and 100,000 gifts are not wrapped. Cut the paper, fold it, tape it, add a ribbon and a bow, then load Santa's sleigh. Play solo or in online co-op for up to 4 players.</pre>
+        </div>
+        <p style="margin-top:24px">It is Christmas Eve. In the workshop stands a Christmas tree as tall as a tower, made of gift boxes. The elves played in the snow all year, and nobody wrapped a single gift. Santa needs 100,000 of them.</p>
+        <p>Every gift goes through the same six steps, and each step is done with your own hands instead of a button press. Play alone, or split the stations between friends and keep the line moving.</p>
+      </div>
+      <ol class="steps">
+        <li><b>Carry</b>Take a box from the tree to the cutting station.</li>
+        <li><b>Cut</b>Follow the line on the wrapping paper with scissors.</li>
+        <li><b>Fold</b>Fold the paper over every side and stick on the child's name tag.</li>
+        <li><b>Tape</b>Pull a strip of tape along each side.</li>
+        <li><b>Decorate</b>Pull the ribbon across the gift and put a bow on top.</li>
+        <li><b>Deliver</b>Load Santa's sleigh. When it is full, the reindeer take off.</li>
+      </ol>
+    </div>
+
+    <h3 style="margin-top:56px">Key features</h3>
+    <div class="features">
+      <div class="feature"><h3>Co-op for 1 to 4 players</h3><p>Host a room and let friends join by Steam invite, room code or the public room list, even after the game has started. The team shares coins, upgrades, elves and the sleigh.</p></div>
+      <div class="feature"><h3>Proximity voice chat</h3><p>Voice chat is built in. Friends sound louder when they stand closer.</p></div>
+      <div class="feature"><h3>Design your own wrapping paper</h3><p>Pick a colour, add up to 4 layers from 12 patterns, and choose a matte, glossy, metallic or glitter finish. Then pick from 5 ribbon styles, 4 bow types and 7 colours.</p></div>
+      <div class="feature"><h3>Build a better workshop</h3><p>26 upgrades let you carry more boxes, run faster and get a bigger sleigh with up to 8 reindeer. Every station grows from hand work to a crank, a wind-up key and a fully automatic machine.</p></div>
+      <div class="feature"><h3>Machines that break</h3><p>Paper gets stuck, a fuse blows, a gear falls off. Someone has to fix the machine to keep the gifts moving.</p></div>
+      <div class="feature"><h3>Elf helpers</h3><p>Hire up to 5 elves and give each one a job. The workshop has room for 6, players and elves together.</p></div>
+      <div class="feature"><h3>Take a break like the elves did</h3><p>Throw snowballs, build a snowman, start the toy train, or hit a friend on the head with a box.</p></div>
+      <div class="feature"><h3>Save Christmas, then do it again</h3><p>Send all the gifts and watch the fireworks. Then start the next Christmas with a new tree and keep your elves and upgrades.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="trailer" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Trailer</span>
+    <h2>Gameplay trailer</h2>
+    <p class="lead">1 min 6 s, 1920x1080, H.264 with sound.</p>
+    <div class="trailer"><video controls preload="none" poster="art/SantaNeedsYou_keyart_1920x1080.jpg" src="SantaNeedsYou_Trailer_1080p.mp4"></video></div>
+    <div class="media-links">
+      <a class="btn ghost" href="SantaNeedsYou_Trailer_1080p.mp4" download>Download trailer MP4 <small>47 MB</small></a>
+      <a class="btn ghost" href="https://store.steampowered.com/app/5806490/Santa_Needs_You/" target="_blank" rel="noopener">Watch on Steam</a>
+    </div>
+  </div>
+</section>
+
+<section id="screenshots">
+  <div class="wrap">
+    <span class="eyebrow">Screenshots</span>
+    <h2>12 screenshots</h2>
+    <p class="lead">1920x1080 JPG with no text or logos. Click one to open the full size file.</p>
+    <div class="grid">
+      <a class="tile" href="screenshots/SantaNeedsYou_01_carrying-boxes.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_01_carrying-boxes.jpg" alt="Carrying boxes" width="800" height="450" loading="lazy"><span class="cap"><span>Carrying boxes</span><span>624 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_02_cutting-machine.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_02_cutting-machine.jpg" alt="Cutting machine" width="800" height="450" loading="lazy"><span class="cap"><span>Cutting machine</span><span>654 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_03_folding-station.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_03_folding-station.jpg" alt="Folding station" width="800" height="450" loading="lazy"><span class="cap"><span>Folding station</span><span>458 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_04_loading-the-sleigh.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_04_loading-the-sleigh.jpg" alt="Loading the sleigh" width="800" height="450" loading="lazy"><span class="cap"><span>Loading the sleigh</span><span>735 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_05_cutting-by-hand.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_05_cutting-by-hand.jpg" alt="Cutting by hand" width="800" height="450" loading="lazy"><span class="cap"><span>Cutting by hand</span><span>721 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_06_snowy-courtyard.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_06_snowy-courtyard.jpg" alt="Snowy courtyard" width="800" height="450" loading="lazy"><span class="cap"><span>Snowy courtyard</span><span>602 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_07_workshop-floor.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_07_workshop-floor.jpg" alt="Workshop floor" width="800" height="450" loading="lazy"><span class="cap"><span>Workshop floor</span><span>729 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_08_wrapped-gifts-and-upgrade-stall.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_08_wrapped-gifts-and-upgrade-stall.jpg" alt="Wrapped gifts and upgrade stall" width="800" height="450" loading="lazy"><span class="cap"><span>Wrapped gifts and upgrade stall</span><span>868 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_09_building-a-snowman.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_09_building-a-snowman.jpg" alt="Building a snowman" width="800" height="450" loading="lazy"><span class="cap"><span>Building a snowman</span><span>565 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_10_finished-gift.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_10_finished-gift.jpg" alt="Finished gift" width="800" height="450" loading="lazy"><span class="cap"><span>Finished gift</span><span>396 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_11_box-bonk.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_11_box-bonk.jpg" alt="Box bonk" width="800" height="450" loading="lazy"><span class="cap"><span>Box bonk</span><span>712 KB</span></span></a>
+      <a class="tile" href="screenshots/SantaNeedsYou_12_wrapping-paper-designer.jpg" target="_blank"><img src="thumbs/SantaNeedsYou_12_wrapping-paper-designer.jpg" alt="Wrapping paper designer" width="800" height="450" loading="lazy"><span class="cap"><span>Wrapping paper designer</span><span>532 KB</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="clips" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Gameplay clips</span>
+    <h2>8 short loops</h2>
+    <p class="lead">Silent MP4 loops of 3 to 10 seconds, made for GIFs, thumbnails and B-roll.</p>
+    <div class="grid">
+      <a class="tile" href="clips/SantaNeedsYou_clip_01_carry.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_01_carry.jpg" data-src="clips/SantaNeedsYou_clip_01_carry.mp4"></video><span class="cap"><span>Carry</span><span>3 MB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_02_cut.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_02_cut.jpg" data-src="clips/SantaNeedsYou_clip_02_cut.mp4"></video><span class="cap"><span>Cut</span><span>1 MB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_03_fold.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_03_fold.jpg" data-src="clips/SantaNeedsYou_clip_03_fold.mp4"></video><span class="cap"><span>Fold</span><span>761 KB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_04_tape.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_04_tape.jpg" data-src="clips/SantaNeedsYou_clip_04_tape.mp4"></video><span class="cap"><span>Tape</span><span>928 KB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_05_decorate.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_05_decorate.jpg" data-src="clips/SantaNeedsYou_clip_05_decorate.mp4"></video><span class="cap"><span>Decorate</span><span>746 KB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_06_automatic-machine.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_06_automatic-machine.jpg" data-src="clips/SantaNeedsYou_clip_06_automatic-machine.mp4"></video><span class="cap"><span>Automatic machine</span><span>4 MB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_07_snowman.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_07_snowman.jpg" data-src="clips/SantaNeedsYou_clip_07_snowman.mp4"></video><span class="cap"><span>Snowman</span><span>635 KB</span></span></a>
+      <a class="tile" href="clips/SantaNeedsYou_clip_08_sleigh.mp4" download><video muted loop playsinline preload="none" poster="posters/SantaNeedsYou_clip_08_sleigh.jpg" data-src="clips/SantaNeedsYou_clip_08_sleigh.mp4"></video><span class="cap"><span>Sleigh</span><span>2 MB</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="art">
+  <div class="wrap">
+    <span class="eyebrow">Logo &amp; art</span>
+    <h2>Logo and key art</h2>
+    <p class="lead">Use the transparent logo over your own thumbnails. The no-logo key art leaves room for your own title.</p>
+    <div class="grid">
+      <a class="tile contain" href="art/SantaNeedsYou_logo_transparent.png" download><img src="art/SantaNeedsYou_logo_transparent.png" alt="Logo, transparent PNG" loading="lazy"><span class="cap"><span>Logo, transparent PNG</span><span>987 KB</span></span></a>
+      <a class="tile " href="art/SantaNeedsYou_keyart_1920x1080.jpg" download><img src="art/SantaNeedsYou_keyart_1920x1080.jpg" alt="Key art 1920x1080" loading="lazy"><span class="cap"><span>Key art 1920x1080</span><span>473 KB</span></span></a>
+      <a class="tile " href="art/SantaNeedsYou_keyart_1920x1080_nologo.jpg" download><img src="art/SantaNeedsYou_keyart_1920x1080_nologo.jpg" alt="Key art 1920x1080, no logo" loading="lazy"><span class="cap"><span>Key art 1920x1080, no logo</span><span>423 KB</span></span></a>
+      <a class="tile " href="art/SantaNeedsYou_library-hero_3840x1240_nologo.jpg" download><img src="art/SantaNeedsYou_library-hero_3840x1240_nologo.jpg" alt="Wide banner 3840x1240, no logo" loading="lazy"><span class="cap"><span>Wide banner 3840x1240, no logo</span><span>684 KB</span></span></a>
+      <a class="tile " href="art/SantaNeedsYou_main-capsule_1232x706.jpg" download><img src="art/SantaNeedsYou_main-capsule_1232x706.jpg" alt="Steam capsule 1232x706" loading="lazy"><span class="cap"><span>Steam capsule 1232x706</span><span>230 KB</span></span></a>
+      <a class="tile " href="art/SantaNeedsYou_header_920x430.jpg" download><img src="art/SantaNeedsYou_header_920x430.jpg" alt="Steam header 920x430" loading="lazy"><span class="cap"><span>Steam header 920x430</span><span>154 KB</span></span></a>
+      <a class="tile tall" href="art/SantaNeedsYou_library-capsule_600x900.jpg" download><img src="art/SantaNeedsYou_library-capsule_600x900.jpg" alt="Vertical cover 600x900" loading="lazy"><span class="cap"><span>Vertical cover 600x900</span><span>163 KB</span></span></a>
+      <a class="tile tall" href="art/SantaNeedsYou_vertical-capsule_748x896.jpg" download><img src="art/SantaNeedsYou_vertical-capsule_748x896.jpg" alt="Vertical capsule 748x896" loading="lazy"><span class="cap"><span>Vertical capsule 748x896</span><span>193 KB</span></span></a>
+      <a class="tile contain" href="art/SantaNeedsYou_icon_184.jpg" download><img src="art/SantaNeedsYou_icon_184.jpg" alt="Game icon 184x184" loading="lazy"><span class="cap"><span>Game icon 184x184</span><span>29 KB</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">System requirements</span>
+    <h2>Windows</h2>
+    <div class="req">
+      <dl><h3>Minimum</h3>
+        <dt>OS</dt><dd>Windows 10 64-bit</dd>
+        <dt>CPU</dt><dd>Intel Core i5-4590 or AMD Ryzen 3 1200</dd>
+        <dt>Memory</dt><dd>8 GB RAM</dd>
+        <dt>GPU</dt><dd>GeForce GTX 1050 Ti 4 GB or Radeon RX 570 4 GB</dd>
+        <dt>Storage</dt><dd>4 GB</dd>
+        <dt>Network</dt><dd>Broadband internet</dd>
+      </dl>
+      <dl><h3>Recommended</h3>
+        <dt>OS</dt><dd>Windows 10 or 11 64-bit</dd>
+        <dt>CPU</dt><dd>Intel Core i5-8400 or AMD Ryzen 5 2600</dd>
+        <dt>Memory</dt><dd>16 GB RAM</dd>
+        <dt>GPU</dt><dd>GeForce GTX 1660 Super 6 GB or Radeon RX 5600 XT 6 GB</dd>
+        <dt>Storage</dt><dd>4 GB</dd>
+        <dt>Network</dt><dd>Broadband internet</dd>
+      </dl>
+    </div>
+    <p class="muted" style="margin-top:16px">A microphone is needed for voice chat.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="eyebrow">About the studio</span>
+    <h2>Titanz Game</h2>
+    <p class="lead">Titanz Game is a Unity game studio. The team builds its own games and also develops and ports games for other studios, on PC, VR and mobile. Its developers have shipped games with more than 25 million downloads.</p>
+    <div class="contact" style="margin-top:36px">
+      <p>Steam keys, interviews or anything missing from this kit: <a style="color:var(--cyan)" href="mailto:contact@titanzgame.com?subject=Santa%20Needs%20You%20press">contact@titanzgame.com</a></p>
+      <a class="btn primary" href="SantaNeedsYou_PressKit.zip" download>Download press kit <small>24 MB</small></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Titanz Game. Santa Needs You! and its art belong to Titanz Game. Free to use in coverage and videos.</span>
+    <nav>
+      <a href="/">titanzgame.com</a>
+      <a href="Factsheet.txt">Factsheet.txt</a>
+      <a href="mailto:contact@titanzgame.com">contact@titanzgame.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
+    navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1500); });
+  }));
+  // Clips load and play only while on screen.
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+  }), { rootMargin: '200px' });
+  document.querySelectorAll('video[data-src]').forEach(v => io.observe(v));
+</script>
+</body>
+</html>
